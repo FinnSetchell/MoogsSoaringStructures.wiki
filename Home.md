@@ -5,9 +5,9 @@
 ![arena](./structure_data/pics/arena.png)
 
 Biomes: overworld biomes
-Spacing: 138
-Separation: 92
-Min Distance from World Origin: 1000
+\nSpacing: 138
+\nSeparation: 92
+\nMin Distance from World Origin: 1000
 
 ## birch_river
 
